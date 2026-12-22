@@ -5,7 +5,7 @@ def get_connection():
         conn = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="1214",
+            password="....",
             database="atm_management"
         )
 
